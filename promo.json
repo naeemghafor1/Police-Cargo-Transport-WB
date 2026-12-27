@@ -1,0 +1,53 @@
+{
+  "apps": [
+    {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
+      "name": "bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
+      "name": "Bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "rewardedVideoURL": "https://files.catbox.moe/isyhb0.mp4"
+    },
+    {
+      "name": "Tzar Shooting",
+      "packageName": "com.gd.tzr.shot.game",
+      "targetAsin": "B0FGVSMGYN",
+      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
+      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
+    },
+    {
+      "name": "Tzar Shooting",
+      "packageName": "com.gd.tzr.shot.game",
+      "targetAsin": "B0FGVSMGYN",
+      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
+      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
+    }
+    ]
+}
